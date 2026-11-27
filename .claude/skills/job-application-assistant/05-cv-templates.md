@@ -168,6 +168,8 @@ cd cv
   "file:///C:/Projects/ai-job-search/cv/Shamik_Mukherjee_CV_<company>_<role>.html"
 ```
 
+**Portfolio copy (decided 2026-11-27):** the Lebenslauf PDF published on the portfolio site (`public/resume/Shamik_Mukherjee_CV_Germany_Lebenslauf.pdf`) is a public variant of this master: the Date of Birth and Marital Status rows are removed, the signature-line date placeholder is just "Reading", and a 16px spacer sits above the Professional Experience heading so the sidebar does not touch it. Build it from a copy of the master (never edit the master for this) and re-render with the command above. The UK/Ireland CV and real German applications are unchanged.
+
 Expected output: 3 pages (this template runs one page longer than the banking template — see "Page structure" below for why that's a deliberate, load-bearing part of the design, not overflow to trim).
 
 ### Page structure (load-bearing — copy this pattern into every derived CV, don't re-derive it)
