@@ -12,7 +12,7 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Triple-market search: **UK** (commutable from Reading, Berkshire), **Germany** (English-speaking roles only — relocation planned independently via the Chancenkarte, not employer-sponsorship-dependent), and **Ireland** (added 2026-08-20 — no independent route, employer sponsorship required like the UK). See `04-job-evaluation.md`'s candidate-specific timing gate — UK and Ireland roles are both time-critical/sponsorship-dependent (UK: current Skilled Worker visa expires February 2027, current employer cannot sponsor a transfer; Ireland: needs a Critical Skills or General Employment Permit sponsor), so both should be checked for active sponsor status before scoring, unlike Germany.
+Triple-market search: **UK** (commutable from Reading, Berkshire), **Germany** (English-speaking roles only — employer sponsorship required since the Chancenkarte was withdrawn 2026-11-27), and **Ireland** (added 2026-08-20 — no independent route, employer sponsorship required like the UK). See `04-job-evaluation.md`'s candidate-specific timing gate — UK and Ireland roles are both time-critical/sponsorship-dependent (UK: current Skilled Worker visa expires February 2027, current employer cannot sponsor a transfer; Ireland: needs a Critical Skills or General Employment Permit sponsor), and Germany now needs a sponsoring employer too, so all three should be checked for active sponsor status before scoring; UK first.
 
 Primary:
 - **linkedin.com/jobs** - LinkedIn job listings (filter: United Kingdom / Germany); also covered by `linkedin-search` CLI
@@ -58,7 +58,7 @@ site:linkedin.com/jobs "Senior Product Owner" OR "Lead Product Owner" payments U
 site:linkedin.com/jobs "Delivery Manager" OR "Agile Delivery Lead" payments OR fintech UK OR Germany
 ```
 
-**Germany-weighted Delivery Manager net (added 2026-08-22).** The candidate's own current/recent title is "Product Owner (Proxy) & Onsite Delivery Manager" - this side of the role has never had its own dedicated search, only the payments/fintech-scoped line above. Germany is the current top-priority market (Chancenkarte relocation timeline; German PR expected in ~21 months, after which the search can return to product-only roles), and per the candidate profile's Germany domain-openness override, these queries deliberately drop the payments/fintech domain restriction rather than carrying it over from the line above:
+**Germany-weighted Delivery Manager net (added 2026-08-22).** The candidate's own current/recent title is "Product Owner (Proxy) & Onsite Delivery Manager" - this side of the role has never had its own dedicated search, only the payments/fintech-scoped line above. Germany was the top-priority market before the Chancenkarte was withdrawn (2026-11-27; UK is now the priority), and per the candidate profile's Germany domain-openness override, these queries deliberately drop the payments/fintech domain restriction rather than carrying it over from the line above:
 
 ```
 site:linkedin.com/jobs "Onsite Delivery Manager" OR "Engagement Delivery Manager" Germany
@@ -87,7 +87,7 @@ Three independent markets, evaluated differently:
 - Elsewhere in the UK (borderline - only for an exceptional fit, given the Feb 2027 visa deadline makes speed more important than location flexibility)
 
 **Germany** (relocation-based, not commute-based):
-- Any German city is in scope, since relocation is planned independently via the Chancenkarte
+- Any German city is in scope, since the candidate will relocate for a sponsored role
 - Hard filter: the role itself must be English-speaking (see Language Filter below) - this matters more than which city it's in
 
 **Ireland** (relocation-based, sponsorship-dependent, added 2026-08-20):

@@ -194,10 +194,10 @@ Chrome's print engine does not support CSS Paged Media counters (`@page { @botto
     <tr><td class="label">Date of Birth:</td><td>09 February 1988</td></tr>
     <tr><td class="label">Nationality:</td><td>Indian</td></tr>
     <tr><td class="label">Marital Status:</td><td>Married</td></tr>
-    <tr><td class="label">Relocation:</td><td>Chancenkarte (Opportunity Card) &ndash; actively preparing application documents</td></tr>
+    <tr><td class="label">Relocation:</td><td>Open to relocation to Germany; employer visa sponsorship required</td></tr>
   </table>
   ```
-  Values come from `01-candidate-profile.md`'s "Personal Details (German-market Lebenslauf CVs only)" section — never re-derive or guess them per role. **Never write "no employer sponsorship needed" or similar** — see CLAUDE.md's Germany-roles note for why that overclaims: the Chancenkarte only means entry and job search don't require a sponsor *first* (unlike the UK's licensed-sponsor system), not that the employer has zero role after hire — converting to a job-based residence permit still involves the employer providing the job contract.
+  Values come from `01-candidate-profile.md`'s "Personal Details (German-market Lebenslauf CVs only)" section — never re-derive or guess them per role. **Never write "no employer sponsorship needed" or similar** — see CLAUDE.md's Germany-roles note for why that overclaims: the candidate needs an employer to sponsor the visa (Chancenkarte withdrawn 2026-11-27), so the Relocation line states that plainly.
 - **A closing signature block** at the very end of `.page3-wrap`: the signature image sits *above* a thin ruled line, with the typed name below it (`.signature-block`, `flex-direction: column; align-items: center`) — not side-by-side with the date, which is how earlier iterations had it and which the candidate flagged as "hanging" with no anchor. The date (`Reading, DD.MM.YYYY` — numeric German format, set to the actual generation date) sits at the opposite end of `.signature-row` from the signature block.
 - **Skills and Languages use flex label/value rows** (`.skills-row`/`.lang-row`, a bold fixed-width label div next to a value div) — the CSS equivalent of moderncv's `\cvitem`, keeping the same tabular label/value convention.
 - **No "References" section** — matches the candidate's own reference Lebenslauf and common German CV practice.
