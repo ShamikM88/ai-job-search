@@ -56,7 +56,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Primary:** Product/backlog ownership, epic & user story elaboration, acceptance criteria, agile delivery (Scrum, SAFe, PI Planning), stakeholder management
 - **Secondary:** Pre-sales/solution architecture, business case development, commercial modelling & bid management (RFP/RFI), Go-to-Market strategy
 - **Domain:** Digital payments, tokenisation (EMV/virtual cards), wallet integrations (Google Pay, Samsung Pay), issuer push provisioning, B2B integration, regulatory compliance (RBI, PCI)
-- **AI-Directed Delivery:** Multi-agent system architecture, AI-output governance, prompt architecture, Claude Code — directed two independent projects with AI coding agents (OpenCAM Framework, with Claude Code for review and merges; AI Job Search Automation), each run under a deliberately different governance model matched to its risk. Full detail in `01-candidate-profile.md`'s Independent Projects section; live portfolio at shamik-mukherjee-portfolio.vercel.app
+- **AI-Directed Delivery:** Multi-agent system architecture, AI-output governance, prompt architecture, Claude Code — directed two independent projects with AI coding agents (OpenCAM Framework, with Claude Code for review and merges; AI Job Search Automation), each run under a deliberately different governance model matched to its risk. Full detail in `01-candidate-profile.md`'s Independent Projects section; live portfolio at shamik.mukherjee.pro (Vercel fallback: shamik-mukherjee-portfolio.vercel.app)
 - **Software:** Jira, Confluence, SQL, Microsoft Office 365, Gemini (AI-augmented delivery)
 
 ### Certifications
@@ -64,6 +64,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 (candidate hadn't consciously registered these as certifications to track) - both are lapsed,
 so treat inclusion in any CV/application as a judgment call, not an automatic add: ask before
 using either in a live application document. -->
+- Claude Certified Architect (Professional) — Anthropic (Issued 2026-11-27; certificate PDF in Downloads, issuer and level as shown on the badge)
 - Associate Cloud Engineer — Google Cloud (Issued Aug 2021, Expired Aug 2023)
 - Financial Markets: A Beginners' Module — National Stock Exchange of India (Issued Dec 2015, Expired Dec 2020)
 
